@@ -18,11 +18,20 @@
       "label": {
         "default": "Erect Banana"
       },
+      "icons": [
+        { "width": 23, "height": 23, "path": "icons/icon_23.png", "scale": [1, 2], "theme": ["all"] },
+        { "width": 48, "height": 48, "path": "icons/icon_48.png", "scale": [1, 2], "theme": ["all"] }
+      ],
       "minimumSize":           { "width": 240, "height": 400 },
       "maximumSize":           { "width": 340, "height": 2000 },
       "preferredDockedSize":   { "width": 260, "height": 600 },
       "preferredFloatingSize": { "width": 260, "height": 600 }
     }
+  ],
+  "icons": [
+    { "width": 23,  "height": 23,  "path": "icons/icon_23.png",  "scale": [1, 2], "theme": ["all"] },
+    { "width": 48,  "height": 48,  "path": "icons/icon_48.png",  "scale": [1, 2], "theme": ["all"] },
+    { "width": 128, "height": 128, "path": "icons/icon_128.png", "scale": [1, 2], "theme": ["all"] }
   ],
   "requiredPermissions": {
     "network": {
