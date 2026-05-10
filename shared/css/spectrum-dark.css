@@ -1,0 +1,8 @@
+/* shared/css/spectrum-dark.css */
+.info-box {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+sp-detail {
+  color: var(--spectrum-global-color-gray-500);
+}
