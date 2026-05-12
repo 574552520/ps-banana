@@ -36,8 +36,9 @@
   "requiredPermissions": {
     "network": {
       "domains": [
-        "https://generativelanguage.googleapis.com",
-        "ws://localhost:18080"
+        "https://lingkeapi.com",
+        "ws://localhost:18080",
+        "ws://127.0.0.1:18080"
       ]
     },
     "localFileSystem": "request",
