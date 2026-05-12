@@ -1,0 +1,9 @@
+# UXP plugin data / temp files
+*.ccx
+*.xd
+.DS_Store
+Thumbs.db
+
+# UXP plugin local data (API keys, temp images)
+# (these live in the PS plugin data folder, not here — just in case)
+*.log

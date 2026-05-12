@@ -1,9 +1,14 @@
-# UXP plugin data / temp files
-*.ccx
-*.xd
+# Bridge build output
+bridge/target/
+
+# Local editor/system files
 .DS_Store
 Thumbs.db
-
-# UXP plugin local data (API keys, temp images)
-# (these live in the PS plugin data folder, not here — just in case)
 *.log
+
+# Local packaged artifacts
+*.zip
+*.7z
+*.rar
+*.exe
+!bridge/**/*.rs
